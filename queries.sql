@@ -1,8 +1,8 @@
 -- ============================================================================
 -- CSCI 340 - Final Database Project
 -- Project: Online Game Server Management System
--- Group: [Insert Group Number]
--- Members: Branden Nassour, Alex [Last Name], Evan [Last Name]
+-- Group: 7
+-- Members: Branden Nassour, Alex Wilmes, Evan Brown
 -- ============================================================================
 
 -- Q1: Find all 'online' servers in the 'NA-West' region, showing their game mode,
